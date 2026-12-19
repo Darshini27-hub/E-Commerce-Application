@@ -3,8 +3,8 @@
 A MERN stack online store where customers browse products, add them to the cart, apply coupons, place orders and review what they received. The admin manages categories, products, stock, orders, coupons and customers from a separate admin panel.
 
 ## Live Links
-- Frontend: (your Vercel link)
-- Backend: (your Render link)
+- Frontend: https://e-commerce-application-xi-eight.vercel.app
+- Backend: https://e-commerce-application-0rtq.onrender.com
 
 ## Tech Stack
 React (Vite), Tailwind CSS, Axios, Context API, Node.js, Express, MongoDB Atlas, Mongoose, JWT, bcrypt
