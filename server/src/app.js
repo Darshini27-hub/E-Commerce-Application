@@ -11,7 +11,16 @@ const allowedOrigins = (process.env.CLIENT_URL || '').split(',').map((url) => ur
 app.use(cors({ origin: allowedOrigins }));
 app.use(express.json({ limit: '10kb' }));   
 app.use(mongoSanitize());                    
-if (process.env.NODE_ENV !== 'test') app.use(morgan('dev'));
+if (process.env.NODE_ENV !== 'test'){
+  app.use(morgan('dev'));
+  app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    message: 'ShopEase API is running'
+  });
+});
+}
+
 app.get('/api/health', (req, res) => {
   res.json({ success: true, message: 'ShopEase API is running' });
 });
